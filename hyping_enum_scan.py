@@ -22,7 +22,7 @@ def main():
 
     target = input("\n[?] Enter Target IP (e.g., 150.1.7.102): ")
     interface = "eth1"
-    zombie = "150.1.7.102" # Based on your topology
+    zombie = "your zombie ip" # Based on your topology
     decoy = "171.124.180.173"
 
     # Dictionary of all your tasks

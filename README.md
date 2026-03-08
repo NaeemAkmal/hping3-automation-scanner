@@ -1,6 +1,6 @@
 # 🛡️ Hping3 Stealth Enumeration Automator
 
-This Python script automates the **Network Enumeration** phase of a penetration test. It was developed to identify open ports and services on a target machine while employing advanced stealth techniques to bypass security measures.
+This Python script automates the **Network Scanning** phase of a penetration test. It was developed to identify open ports and services on a target machine while employing advanced stealth techniques to bypass security measures.
 
 ## 🚀 Key Features (Enumeration & Evasion)
 - **TCP SYN Scan:** Automated probing of ports 1-1024 to map the attack surface.
